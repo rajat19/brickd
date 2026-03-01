@@ -76,6 +76,18 @@ src/
 └── index.css        # Global styles & Tailwind directives
 ```
 
+## 🌐 Deployment
+
+The app is automatically deployed to **GitHub Pages** on every push to `main`.
+
+**Live URL:** [https://rajat19.github.io/brickd/](https://rajat19.github.io/brickd/)
+
+To enable deployment on your fork:
+
+1. Go to **Settings → Pages** in your GitHub repo
+2. Set **Source** to **GitHub Actions**
+3. Push to `main` — the workflow will build and deploy automatically
+
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
